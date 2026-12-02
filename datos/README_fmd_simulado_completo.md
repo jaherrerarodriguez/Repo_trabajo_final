@@ -72,3 +72,6 @@ Para evaluar la conectividad comercial como factor de riesgo, se simularon métr
 ---
 ## 4. Uso Previsto
 Este conjunto de datos está diseñado exclusivamente para fines académicos y de simulación metodológica. Permite validar algoritmos de detección temprana, evaluar planes de contingencia basados en la estructura de redes (SNA) y entrenar modelos predictivos de regresión o machine learning para la identificación de factores de riesgo ambientales y comerciales en enfermedades vesiculares transfronterizas.
+
+## 5. Uso de IA
+La script empleada para simular los datos fue elaborada con ayuda de IA, en particular el modelo Gemini disponible en septiembre de 2026.
