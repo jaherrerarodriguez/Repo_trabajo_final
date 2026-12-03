@@ -137,10 +137,6 @@ Los datos utilizados en este repositorio <strong>combinan una estructura espacia
 * **Cronología epidemiológica:** Simulación de `Fecha_Sospecha` a partir del inicio del brote (`2001-02-15` + distribución gamma), `Fecha_Positividad` (1 a 4 días post-sospecha) y `Fecha_Sacrificio` (1 a 2 días post-confirmación para casos, más un 15% de controles sometidos a sacrificio preventivo contiguo).
 * **Métricas de red de contactos:** Simulación de grados de entrada/salida (`In_Degree`, `Out_Degree`), cadenas de contacto (`Ingoing_Contact_Chain`, `Outgoing_Contact_Chain`) y medidas de centralidad (`Betweenness_Centrality`, `Closeness_Centrality`).
 
-**Prompt / Instrucciones base utilizadas para el script de simulación:**
-```text
-<!-- Completar opcionalmente si conservas el prompt literal que le pediste a Gemini hace dos meses; si no, puedes eliminar este bloque de código -->
-```
 
 [Volver al índice](#indice)
 
