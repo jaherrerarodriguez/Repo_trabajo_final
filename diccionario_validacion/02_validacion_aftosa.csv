@@ -1,0 +1,6 @@
+"Variable / Regla","Control aplicado","Criterio de aceptación","n revisados","Resultado"
+"estatus","Categorías válidas","Solo ""caso"" o ""control"", sin NA",2276,"OK"
+"Tipo_Explotacion","Categorías válidas","Solo ""Monoespecie"" o ""Multiespecie"", sin NA",2276,"OK"
+"Bovinos_Adultos","No negatividad","Valores >= 0",2276,"OK"
+"Animales_Susceptibles","Coherencia biológica","Suma de bovinos, ovinos y porcinos > 0",2276,"OK"
+"ID_Predio","Unicidad","Sin identificadores duplicados",2276,"OK"
